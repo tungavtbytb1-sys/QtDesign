@@ -10,11 +10,9 @@ class MyMainWindow(QtWidgets.QMainWindow):
     def loadUi(self):
         print("load ui done")
         name = input("Thuc hien nhap lai ten file can convert to py:")
-        namePy = name + ".py"
-        print("namePy: ", namePy)
-        if(os.path.isfile(namePy)):
+        nameUi = name + ".ui"
+        if(os.path.isfile(nameUi)):
             print("file ton tai")
-            nameUi = name + ".ui"
             uic.loadUi(nameUi, self)
         else:
             print("file ban nhap khong ton tai")
